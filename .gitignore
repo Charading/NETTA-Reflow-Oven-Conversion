@@ -1,0 +1,25 @@
+# PlatformIO build files
+firmware/.pio/
+firmware/.vscode/
+
+# KiCad backup files
+hardware/*-backups/
+hardware/fp-info-cache
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Compiled binaries (can be rebuilt)
+*.o
+*.a
+*.elf
+
+# Keep firmware.bin if you want to distribute pre-built binaries
+# firmware/.pio/build/*/firmware.bin
